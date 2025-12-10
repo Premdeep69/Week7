@@ -1,0 +1,16 @@
+﻿@page "/profile"
+
+@code {
+    string photoPath = "https://as2.ftcdn.net/jpg/03/17/26/17/1000_F_317261750_xCU5WOmNyPJrCLe7UTiGVpBsTIOjhkKU.jpg";
+    string studentName = "Xuan Chemjong";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
+
+<h2>Student Profile</h2>
+
+<img src="@photoPath" alt="Student Photo" style="width:200px; border-radius:10px; margin-bottom:15px;" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
